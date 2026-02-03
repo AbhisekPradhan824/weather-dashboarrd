@@ -6,7 +6,7 @@ A beautiful, responsive weather dashboard built with React that provides real-ti
 
 ## 🌐 Live Demo
 
-**[View Live Demo](https://your-weather-dashboard.vercel.app)**
+**[View Live Demo](https://weather-dashboard-abhisek.netlify.app/)**
 
 ## ✨ Features
 
