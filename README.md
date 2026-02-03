@@ -2,7 +2,8 @@
 
 A beautiful, responsive weather dashboard built with React that provides real-time weather information for any city worldwide.
 
-![Weather Dashboard Preview](./screenshots/dashboard-preview.png)
+![Weather Dashboard Preview-1](./screenshots/dashboard-preview1.png)
+![Weather Dashboard Preview-2](./screenshots/dashboard-preview2.png)
 
 ## 🌐 Live Demo
 
@@ -31,12 +32,12 @@ A beautiful, responsive weather dashboard built with React that provides real-ti
 
 ### Desktop View
 
-![Desktop View](./screenshots/desktop.png)
+![Desktop View](./screenshots/screenshot-desktop.png)
 
 ### Mobile View
 
-![Mobile View](./screenshots/mobile.png)
+![Mobile View](./screenshots/screenshot-mobile.png)
 
 ### Search Results
 
-![Search Results](./screenshots/search-results.png)
+![Search Results](./screenshots/screenshot-search.png)
