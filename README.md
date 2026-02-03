@@ -9,9 +9,15 @@ A beautiful, responsive weather dashboard built with React that provides real-ti
 
 ## 🌐 Live Demo
 
-<a href="https://weather-dashboard-abhisek.netlify.app/" target="_blank">
-  <img src="https://img.shields.io/badge/LIVE%20DEMO-Click%20Here-brightgreen?style=for-the-badge&logo=netlify" alt="Live Demo" />
-</a>
+<p>
+  <a href="https://weather-dashboard-abhisek.netlify.app/">
+    <img src="https://img.shields.io/badge/🌐%20Live%20Demo-Visit-success?style=for-the-badge" alt="Live Demo" />
+  </a>
+  &nbsp;
+  <a href="https://github.com/YOUR_USERNAME/weather-dashboard">
+    <img src="https://img.shields.io/badge/📂%20Source%20Code-GitHub-black?style=for-the-badge&logo=github" alt="GitHub" />
+  </a>
+</p>
 
 ---
 
@@ -54,8 +60,8 @@ A beautiful, responsive weather dashboard built with React that provides real-ti
 
 **Abhisek**
 
-[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/YOUR_USERNAME)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/YOUR_PROFILE)
+[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AbhisekPradhan824/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pradhanabhisek748/)
 
 ---
 
