@@ -14,7 +14,7 @@ A beautiful, responsive weather dashboard built with React that provides real-ti
     <img src="https://img.shields.io/badge/🌐%20Live%20Demo-Visit-success?style=for-the-badge" alt="Live Demo" />
   </a>
   &nbsp;
-  <a href="https://github.com/YOUR_USERNAME/weather-dashboard">
+  <a href="https://github.com/AbhisekPradhan824/weather-dashboard">
     <img src="https://img.shields.io/badge/📂%20Source%20Code-GitHub-black?style=for-the-badge&logo=github" alt="GitHub" />
   </a>
 </p>
