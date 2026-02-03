@@ -1,0 +1,42 @@
+# 🌤️ Weather Dashboard
+
+A beautiful, responsive weather dashboard built with React that provides real-time weather information for any city worldwide.
+
+![Weather Dashboard Preview](./screenshots/dashboard-preview.png)
+
+## 🌐 Live Demo
+
+**[View Live Demo](https://your-weather-dashboard.vercel.app)**
+
+## ✨ Features
+
+- 🔍 **City Search** - Search weather for any city worldwide
+- 🌡️ **Current Weather** - Real-time temperature, conditions, and feels-like temperature
+- 📊 **Weather Details** - Humidity, wind speed, pressure, visibility, and more
+- 📅 **5-Day Forecast** - Extended weather forecast with daily highs and lows
+- 📍 **Geolocation** - Get weather for your current location (optional)
+- 🎨 **Glassmorphism UI** - Modern, beautiful glass-effect design
+- 📱 **Fully Responsive** - Works perfectly on desktop, tablet, and mobile
+- ⚡ **Fast & Lightweight** - Optimized performance with minimal load times
+
+## 🛠️ Built With
+
+- **React 18** - Frontend library
+- **CSS3** - Custom styling with CSS variables & animations
+- **OpenWeatherMap API** - Weather data provider
+- **React Icons** - Icon library
+- **Vercel** - Deployment platform
+
+## 📸 Screenshots
+
+### Desktop View
+
+![Desktop View](./screenshots/desktop.png)
+
+### Mobile View
+
+![Mobile View](./screenshots/mobile.png)
+
+### Search Results
+
+![Search Results](./screenshots/search-results.png)
